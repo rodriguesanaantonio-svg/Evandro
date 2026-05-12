@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Doces da Tia Ana</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background:#fff7f0;
+    color:#333;
+}
+
+header{
+    background:linear-gradient(90deg,#d62828,#f77f00);
+    color:white;
+    text-align:center;
+    padding:30px 20px;
+}
+
+.logo{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+}
+
+.logo-circle{
+    width:120px;
+    height:120px;
+    background:white;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin-bottom:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+.logo-circle span{
+    font-size:55px;
+}
+
+header h1{
+    font-size:42px;
+}
+
+header p{
+    margin-top:10px;
+    font-size:18px;
+}
+
+.hero{
+    text-align:center;
+    padding:60px 20px;
+    background:#ffe8cc;
+}
+
+.hero h2{
+    font-size:36px;
+    color:#d62828;
+    margin-bottom:15px;
+}
+
+.hero p{
+    max-width:700px;
+    margin:auto;
+    font-size:18px;
+    line-height:1.6;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:14px 28px;
+    background:#d62828;
+    color:white;
+    text-decoration:none;
+    border-radius:10px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#a4161a;
+}
+
+.receitas{
+    padding:60px 20px;
+}
+
+.receitas h2{
+    text-align:center;
+    margin-bottom:40px;
+    color:#d62828;
+    font-size:34px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card-content h3{
+    margin-bottom:10px;
+    color:#d62828;
+}
+
+.preco{
+    font-size:22px;
+    font-weight:bold;
+    color:#f77f00;
+    margin:15px 0;
+}
+
+footer{
+    background:#d62828;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    color:white;
+    padding:15px 20px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:bold;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <div class="logo-circle">
+            <span>🎂</span>
+        </div>
+        <h1>Doces da Tia Ana</h1>
+        <p>As melhores receitas de bolo do mundo a partir de 2000 Kz</p>
+    </div>
+</header>
+
+<section class="hero">
+    <h2>Receitas Premium para Fazer e Vender</h2>
+    <p>
+        Descubra receitas incríveis de bolos profissionais,
+        deliciosos e perfeitos para aniversários, casamentos,
+        festas e vendas.
+    </p>
+
+    <a href="#receitas" class="btn">Ver Receitas</a>
+</section>
+
+<section class="receitas" id="receitas">
+    <h2>Receitas Mais Vendidas</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587" alt="Bolo Chocolate">
+
+            <div class="card-content">
+                <h3>Bolo Supremo de Chocolate</h3>
+                <p>Receita cremosa, fofinha e profissional.</p>
+                <div class="preco">2.000 Kz</div>
+                <a href="#" class="btn">Comprar</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1464306076886-da185f6a9d05" alt="Red Velvet">
+
+            <div class="card-content">
+                <h3>Red Velvet Premium</h3>
+                <p>Receita elegante para festas especiais.</p>
+                <div class="preco">3.500 Kz</div>
+                <a href="#" class="btn">Comprar</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1621303837174-89787a7d4729" alt="Cheesecake">
+
+            <div class="card-content">
+                <h3>Cheesecake Internacional</h3>
+                <p>Sabor irresistível e acabamento profissional.</p>
+                <div class="preco">4.000 Kz</div>
+                <a href="#" class="btn">Comprar</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1559622214-f8a9850965bb" alt="Bolo Morango">
+
+            <div class="card-content">
+                <h3>Bolo Deluxe de Morango</h3>
+                <p>Receita perfeita para vendas e encomendas.</p>
+                <div class="preco">2.500 Kz</div>
+                <a href="#" class="btn">Comprar</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Doces da Tia Ana — Todos os direitos reservados</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/244924887853" target="_blank">
+WhatsApp
+</a>
+
+</body>
+</html> 
